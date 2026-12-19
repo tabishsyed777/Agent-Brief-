@@ -31,3 +31,44 @@ The workflow is explicit: plan → gather → extract → cite → write. Source
 
 MIT
 
+---
+
+## Architecture & Repository Map
+
+```mermaid
+flowchart TD
+    root["Agent-Brief-"]
+    root --> n0["src/ (8 files): Core source"]
+    root --> n1["tests/ (1 files): Automated tests"]
+    root --> n2["pyproject.toml: Python project config"]
+```
+
+## Project Overview
+
+| Attribute | Details |
+| --- | --- |
+| **Repository** | `Agent-Brief-` |
+| **Status** | Active repository |
+| **Files (tracked scope)** | 13 |
+| **Primary Languages** | Python (4) |
+| **Tests** | Included |
+| **CI / Workflows** | Not configured |
+| **License** | Present (`LICENSE`) |
+
+## Repository Structure
+
+| Path | Type | Files | Purpose |
+| --- | --- | ---: | --- |
+| `src/` | Directory | 8 | Core source code |
+| `tests/` | Directory | 1 | Automated test suite |
+| `.gitignore` | File | 1 | Git ignore rules |
+| `LICENSE` | File | 1 | License terms |
+| `pyproject.toml` | File | 1 | Python project configuration and dependencies |
+| `README.md` | File | 1 | Project documentation |
+
+## Quick Reference Commands
+
+| Task | Command |
+| --- | --- |
+| **Install (editable)** | `pip install -e .` |
+| **Run tests** | `pytest` or `python3 -m unittest discover -s tests` |
